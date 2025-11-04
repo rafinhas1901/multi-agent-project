@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-tavily
+langchain-community
+langgraph
+openai
+matplotlib
+seaborn
+duckduckgo-search
